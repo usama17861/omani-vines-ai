@@ -1,0 +1,41 @@
+
+{
+  "channel": "OMANI VINES",
+  "handle": "@omani_vines",
+  "free_mode": true,
+  "daily_video_limit": 1,
+  "video_format": "YouTube Shorts",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "languages": ["Urdu", "English", "Arabic"],
+  "voiceover": {
+    "enabled": true,
+    "voice": "male",
+    "style": "natural human-like",
+    "avoid_robotic_voice": true
+  },
+  "music": {
+    "enabled": true,
+    "rights_required": true
+  },
+  "thumbnail": {
+    "use_actual_video_frame": true,
+    "style": "dark navy black brush",
+    "text_colors": ["yellow", "white", "red"]
+  },
+  "watermark": {
+    "text": "OMANI VINES",
+    "use_full_logo": true,
+    "position": "center",
+    "opacity": 0.3
+  },
+  "editing": {
+    "trending_transitions": true,
+    "preserve_original_faces": true,
+    "preserve_natural_skin_tone": true
+  },
+  "publishing": {
+    "mode": "approval_required",
+    "auto_publish": false
+  }
+}
