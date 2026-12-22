@@ -1,0 +1,9 @@
+OMANI VINES AI — one-time setup
+
+1) Upload the contents of this folder to the existing GitHub repository `usama17861/omani-vines-ai`.
+2) In GitHub: Settings > Secrets and variables > Actions > New repository secret.
+3) Add SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (never put them in files or chat).
+4) Actions > OMANI VINES Daily Short > Run workflow.
+5) Check the run logs and the private Supabase bucket `ov-ai-media`.
+
+This starter creates drafts only. It does not publish to YouTube.
